@@ -1,0 +1,5 @@
+﻿file,name,url,downloaded,rows
+population,"ЖИЛИЙН ДУНДАЖ ХҮН АМЫН ТОО, аймаг, нийслэл, жилээр","https://data.1212.mn/api/v1/mn/NSO/Population, household/1_Population, household/DT_NSO_0300_002V1.px",2026-12-01,1008
+unemployment,"АЖИЛГҮЙДЛИЙН ТҮВШИН, насны бүлэг, хүйс, бүс, аймаг, нийслэл, жилээр",https://data.1212.mn/api/v1/mn/NSO/Regional development/Labour and business/DT_NSO_0400_020V2_10.px,2026-12-01,19227
+salary,"АЖИЛЛАГЧДЫН САРЫН ДУНДАЖ НЭРЛЭСЭН ЦАЛИН,бүс,аймаг, нийслэл, хүйс, жилээр","https://data.1212.mn/api/v1/mn/NSO/Labour, business/Wages/MONTHLY AVERAGE NOMINAL WAGES, by region, aimags and the Capital, by gender/DT_NSO_0400_021V1.px",2026-12-01,2604
+vehicles,"БҮРТГЭЛТЭЙ ТЭЭВРИЙН ХЭРЭГСЛИЙН ТОО, төрөл, бүс, аймаг, нийслэл, жилээр","https://data.1212.mn/api/v1/mn/NSO/Industry, service/Transportation/DT_NSO_1200_013V3.px",2026-12-01,7168
