@@ -5,3 +5,5 @@ scipy
 scikit-learn
 requests
 ipykernel
+streamlit>=1.50
+plotly
